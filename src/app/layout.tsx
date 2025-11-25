@@ -13,8 +13,8 @@ const INTER = Inter({
     display: "swap",
 });
 export const metadata: Metadata = {
-    title: "Next App Boilerplate",
-    description: "WIP",
+    title: "Embed AI Agent",
+    description: "Integration of Voiceflow AI agent in hyper-minimal chat app form",
 };
 
 export default function RootLayout(properties: Properties) {
